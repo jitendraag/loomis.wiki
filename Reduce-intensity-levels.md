@@ -19,7 +19,9 @@ NOTE: This doesn't work as expected yet. When 2 intensity levels are selected, t
 
 ##Library Usage
 
-```newImage := pkg.ReduceIntensityLevels(img, levelCount)
+```
+newImage := pkg.ReduceIntensityLevels(img, levelCount)
 
 image is of type image.Image
-levelCount is an integer between 2 and 128 (stick to power of 2)```
+levelCount is an integer between 2 and 128 (stick to power of 2)
+```
