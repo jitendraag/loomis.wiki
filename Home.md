@@ -6,4 +6,6 @@ Some examples below:
 
 * [Reduce intensity levels](https://github.com/jitendraag/loomis/wiki/Reduce-intensity-levels)
 
+* [Log Transformation](https://github.com/jitendraag/loomis/wiki/Log-Transformation)
+
 Photo Credits: Green Bee Eater photograph - https://unsplash.com/photos/L4hg5o67jdw
