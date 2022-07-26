@@ -10,4 +10,6 @@ Some examples below:
 
 * [Power-Law Transformation](https://github.com/jitendraag/loomis/wiki/Power-Law-Transformation)
 
+* [Bit Plane Slicing](https://github.com/jitendraag/loomis/wiki/Bit-Plane-Slicing)
+
 Photo Credits: Green Bee Eater photograph - https://unsplash.com/photos/L4hg5o67jdw
