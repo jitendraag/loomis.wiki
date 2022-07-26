@@ -12,4 +12,6 @@ Some examples below:
 
 * [Bit Plane Slicing](https://github.com/jitendraag/loomis/wiki/Bit-Plane-Slicing)
 
+* [Bit Number Slicing](https://github.com/jitendraag/loomis/wiki/Bit-Number-Slicing)
+
 Photo Credits: Green Bee Eater photograph - https://unsplash.com/photos/L4hg5o67jdw
