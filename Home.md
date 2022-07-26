@@ -8,4 +8,6 @@ Some examples below:
 
 * [Log Transformation](https://github.com/jitendraag/loomis/wiki/Log-Transformation)
 
+* [Power-Law Transformation](https://github.com/jitendraag/loomis/wiki/Power-Law-Transformation)
+
 Photo Credits: Green Bee Eater photograph - https://unsplash.com/photos/L4hg5o67jdw
