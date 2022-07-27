@@ -16,4 +16,6 @@ Some examples below:
 
 * [Histogram Equalization](https://github.com/jitendraag/loomis/wiki/Histogram-Equalization)
 
+* [Convert to grayscale](https://github.com/jitendraag/loomis/wiki/Convert-to-Grayscale)
+
 Photo Credits: Green Bee Eater photograph - https://unsplash.com/photos/L4hg5o67jdw
