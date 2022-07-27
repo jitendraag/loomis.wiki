@@ -14,4 +14,6 @@ Some examples below:
 
 * [Bit Number Slicing](https://github.com/jitendraag/loomis/wiki/Bit-Number-Slicing)
 
+* [Histogram Equalization](https://github.com/jitendraag/loomis/wiki/Histogram-Equalization)
+
 Photo Credits: Green Bee Eater photograph - https://unsplash.com/photos/L4hg5o67jdw
