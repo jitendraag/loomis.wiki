@@ -16,6 +16,8 @@ Some examples below:
 
 * [Histogram Equalization](https://github.com/jitendraag/loomis/wiki/Histogram-Equalization)
 
-* [Convert to grayscale](https://github.com/jitendraag/loomis/wiki/Convert-to-Grayscale)
+* [Convert to Grayscale](https://github.com/jitendraag/loomis/wiki/Convert-to-Grayscale)
+
+* [Smooth Spatial Filter](https://github.com/jitendraag/loomis/wiki/Smoothing-Spatial-Filter)
 
 Photo Credits: Green Bee Eater photograph - https://unsplash.com/photos/L4hg5o67jdw
