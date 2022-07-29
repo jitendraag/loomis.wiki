@@ -18,6 +18,8 @@ Some examples below:
 
 * [Convert to Grayscale](https://github.com/jitendraag/loomis/wiki/Convert-to-Grayscale)
 
-* [Smooth Spatial Filter](https://github.com/jitendraag/loomis/wiki/Smoothing-Spatial-Filter)
+* [Smoothing Spatial Filter](https://github.com/jitendraag/loomis/wiki/Smoothing-Spatial-Filter)
+
+* [Non-Linear Smoothing Spatial Filter](https://github.com/jitendraag/loomis/wiki/Non-Linear-Smoothing-Spatial-Filter
 
 Photo Credits: Green Bee Eater photograph - https://unsplash.com/photos/L4hg5o67jdw
