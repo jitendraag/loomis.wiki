@@ -22,4 +22,6 @@ Some examples below:
 
 * [Non-Linear Smoothing Spatial Filter](https://github.com/jitendraag/loomis/wiki/Non-Linear-Smoothing-Spatial-Filter)
 
+* [Gaussian Smoothing Spatial Filter](https://github.com/jitendraag/loomis/wiki/Gaussian-Spatial-Filter)
+
 Photo Credits: Green Bee Eater photograph - https://unsplash.com/photos/L4hg5o67jdw
